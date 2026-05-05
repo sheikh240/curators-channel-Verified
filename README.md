@@ -1,0 +1,2 @@
+# curators-channel-Verified
+everyone
